@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:27:10Z",
+  "generated_at": "2026-12-01T03:18:22Z",
   "policy": "Public HTML only. First presale must be manually verified; next 90 days.",
   "events": [],
   "candidates": [
@@ -8,7 +8,7 @@
       "title": "최근 본 최근 본 상품",
       "url": "https://nol.yanolja.com/recent-product/list?target=HOME",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -16,7 +16,7 @@
       "title": "전시/행사",
       "url": "https://nol.yanolja.com/ticket/display/ranking/exhibition",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -24,7 +24,7 @@
       "title": "클래식/무용",
       "url": "https://nol.yanolja.com/ticket/display/ranking/classic",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -32,87 +32,87 @@
       "title": "아동/가족",
       "url": "https://nol.yanolja.com/ticket/display/ranking/family",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Interpark / NOL",
-      "title": "1위, 신규 1 NEW 2026 계룡시 송년음악회 장소 계룡문화예술의전당 대공연장 공연기간 26.12.12 단독판매 예매율 31.1퍼센트 예매율 31.1%",
-      "url": "https://nol.yanolja.com/ticket/products/26017045",
+      "title": "1위 1 JX 2027 TOUR ENCORE CONCERT 〈CORE〉 in BUSAN 장소 BEXCO 공연기간 27.01.01 ~ 27.01.03 단독판매 예매율 46.2퍼센트 예매율 46.2%",
+      "url": "https://nol.yanolja.com/ticket/products/26016892",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Interpark / NOL",
-      "title": "2위 2 브루노 마스 내한공연 장소 고양종합운동장 주경기장 공연기간 27.05.21 ~ 27.05.30 단독판매 예매율 3.8퍼센트 예매율 3.8%",
+      "title": "2위 2 2027 라포엠 단독콘서트 〈LA POEM SYMPHONY〉 장소 세종문화회관 대극장 공연기간 27.01.02 ~ 27.01.03 예매율 3.1퍼센트 예매율 3.1%",
+      "url": "https://nol.yanolja.com/ticket/products/P0004954",
+      "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
+      "discovered_at": "2026-12-01T03:18:22Z",
+      "verification_status": "未核实首次预售时间"
+    },
+    {
+      "platform": "Interpark / NOL",
+      "title": "3위 3 COUNTDOWN FANTASY 2026-2027 장소 킨텍스 제2전시장 7홀, 8홀 공연기간 26.12.31 예매율 2.1퍼센트 예매율 2.1%",
+      "url": "https://nol.yanolja.com/ticket/products/26014568",
+      "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
+      "discovered_at": "2026-12-01T03:18:22Z",
+      "verification_status": "未核实首次预售时间"
+    },
+    {
+      "platform": "Interpark / NOL",
+      "title": "4위 4 브루노 마스 내한공연 장소 고양종합운동장 주경기장 공연기간 27.05.21 ~ 27.05.30 단독판매 예매율 2.0퍼센트 예매율 2.0%",
       "url": "https://nol.yanolja.com/ticket/products/26012591",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Interpark / NOL",
-      "title": "3위 3 마룬5 내한공연 장소 킨텍스 제1전시장 4,5홀 공연기간 27.01.27 단독판매 예매율 3.2퍼센트 예매율 3.2%",
-      "url": "https://nol.yanolja.com/ticket/products/26011315",
-      "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-11-30T02:27:10Z",
-      "verification_status": "未核实首次预售时间"
-    },
-    {
-      "platform": "Interpark / NOL",
-      "title": "4위 4 2026 어반자카파 콘서트 〈크리스마스〉 장소 블루스퀘어 우리WON뱅킹홀 공연기간 26.12.24 ~ 26.12.26 단독판매 예매율 3.1퍼센트 예매율 3.1%",
-      "url": "https://nol.yanolja.com/ticket/products/26016692",
-      "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-11-30T02:27:10Z",
-      "verification_status": "未核实首次预售时间"
-    },
-    {
-      "platform": "Interpark / NOL",
-      "title": "5위 5 쏜애플 콘서트 ‘디오라마’ 장소 킨텍스 제2전시장 9홀 공연기간 27.01.09 ~ 27.01.10 단독판매 예매율 2.9퍼센트 예매율 2.9%",
+      "title": "5위 5 쏜애플 콘서트 ‘디오라마’ 장소 킨텍스 제2전시장 9홀 공연기간 27.01.09 ~ 27.01.10 단독판매 예매율 1.5퍼센트 예매율 1.5%",
       "url": "https://nol.yanolja.com/ticket/products/26016745",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Interpark / NOL",
-      "title": "6위 6 2026 성시경 연말 콘서트 〈성시경〉 장소 KSPO DOME 공연기간 26.12.31 ~ 27.01.03 단독판매 예매율 2.5퍼센트 예매율 2.5%",
+      "title": "6위 6 2026 성시경 연말 콘서트 〈성시경〉 장소 KSPO DOME 공연기간 26.12.31 ~ 27.01.03 단독판매 예매율 1.5퍼센트 예매율 1.5%",
       "url": "https://nol.yanolja.com/ticket/products/26015783",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Interpark / NOL",
-      "title": "7위 7 장범준 겨울 공연 〈나의 정원〉 - 부산 장소 소향씨어터 우리은행홀 공연기간 27.01.09 ~ 27.01.10 단독판매 예매율 2.1퍼센트 예매율 2.1%",
-      "url": "https://nol.yanolja.com/ticket/products/26017067",
+      "title": "7위 7 2026 어반자카파 콘서트 〈크리스마스〉 장소 블루스퀘어 우리WON뱅킹홀 공연기간 26.12.24 ~ 26.12.26 단독판매 예매율 1.4퍼센트 예매율 1.4%",
+      "url": "https://nol.yanolja.com/ticket/products/26016692",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Interpark / NOL",
-      "title": "8위 8 자우림 단독 콘서트 ［ MIDNIGHT EXPRESS 2026-2027 ］ - 부산 장소 벡스코 오디토리움 공연기간 26.12.25 단독판매 예매율 1.6퍼센트 예매율 1.6%",
-      "url": "https://nol.yanolja.com/ticket/products/26015508",
+      "title": "8위 8 마룬5 내한공연 장소 킨텍스 제1전시장 4,5홀 공연기간 27.01.27 단독판매 예매율 1.2퍼센트 예매율 1.2%",
+      "url": "https://nol.yanolja.com/ticket/products/26011315",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Interpark / NOL",
-      "title": "9위 9 한로로 (HANRORO) 5th 단독콘서트 ［물음표］ 장소 네이버 아레나 앳 인스파이어((구)인스파이어 아레나) 공연기간 27.01.02 ~ 27.01.03 예매율 1.4퍼센트 예매율 1.4%",
-      "url": "https://nol.yanolja.com/ticket/products/26015537",
+      "title": "9위 9 뮤지컬 갈라 : Quattro - 수원 장소 경기아트센터 대극장 공연기간 26.12.02 단독판매 예매율 1.1퍼센트 예매율 1.1%",
+      "url": "https://nol.yanolja.com/ticket/products/26016786",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Interpark / NOL",
-      "title": "10위 10 2026-27 엠씨더맥스 이수 콘서트 ‘겨울나기’ - 서울 장소 코엑스 D홀 (COEX HALL D) 공연기간 26.12.31 ~ 27.01.01 단독판매 예매율 1.4퍼센트 예매율 1.4%",
-      "url": "https://nol.yanolja.com/ticket/products/26015028",
+      "title": "10위 10 장범준 겨울 공연 〈나의 정원〉 - 서울 장소 명화라이브홀 공연기간 26.12.20 ~ 26.12.21 단독판매 예매율 1.1퍼센트 예매율 1.1%",
+      "url": "https://nol.yanolja.com/ticket/products/26016955",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -120,7 +120,7 @@
       "title": "하단 정보",
       "url": "https://ticket.melon.com/main/index.htm#footer",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -128,7 +128,7 @@
       "title": "뮤지컬/연극",
       "url": "https://ticket.melon.com/concert/index.htm?genreType=GENRE_ART",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -136,7 +136,7 @@
       "title": "팬클럽/팬미팅",
       "url": "https://ticket.melon.com/concert/index.htm?genreType=GENRE_FAN",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -144,7 +144,7 @@
       "title": "전시/행사",
       "url": "https://ticket.melon.com/concert/index.htm?genreType=GENRE_EXH",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -152,7 +152,7 @@
       "title": "테마/지역",
       "url": "https://ticket.melon.com/region/index.htm",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -160,7 +160,7 @@
       "title": "티켓오픈소식",
       "url": "https://ticket.melon.com/csoon/index.htm",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -168,7 +168,7 @@
       "title": "전체이벤트",
       "url": "https://ticket.melon.com/event/index.htm?mid=1",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -176,7 +176,7 @@
       "title": "당첨자발표",
       "url": "https://ticket.melon.com/event/announced.htm?mid=3",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -184,7 +184,7 @@
       "title": "참여이벤트",
       "url": "https://ticket.melon.com/event/my.htm?mid=4",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -192,7 +192,7 @@
       "title": "마이티켓홈",
       "url": "https://ticket.melon.com/myticket/index.htm",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -200,7 +200,7 @@
       "title": "예매확인/취소",
       "url": "https://ticket.melon.com/myticket/rsrvList.htm",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -208,31 +208,39 @@
       "title": "공연예매권",
       "url": "https://ticket.melon.com/myticket/advtkList.htm",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Melon Ticket",
-      "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “초행성” in Goyang YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “초행성” in Goyang 2027.04.17 - 2027.04.17",
-      "url": "https://ticket.melon.com/performance/index.htm?prodId=214279",
+      "title": "TAEYEON CONCERT - F.L.Y. in Seoul 국내 선예매 오픈 TAEYEON CONCERT - F.L.Y. in Seoul 2027.01.15 - 2027.01.17",
+      "url": "https://ticket.melon.com/performance/index.htm?prodId=214353",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Melon Ticket",
-      "title": "EXO-KASE Fancon Tour SILENT CITY in SEOUL 추가회차 국내 선예매 EXO-KASE Fancon Tour - SILENT CITY in SEOUL 2027.01.08 - 2027.01.10",
-      "url": "https://ticket.melon.com/performance/index.htm?prodId=214310",
+      "title": "HYUKOH [33] TOUR - SEOUL 추가회차 오픈 HYUKOH [33] TOUR - SEOUL 2027.01.15 - 2027.01.17",
+      "url": "https://ticket.melon.com/performance/index.htm?prodId=214266",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Melon Ticket",
-      "title": "마마무(MAMAMOO) 2026 WORLD TOUR [4WARD] FINALE in SEOUL 마마무(MAMAMOO) 2026 WORLD TOUR [4WARD] FINALE in SEOUL 2027.01.02 - 2027.01.03",
-      "url": "https://ticket.melon.com/performance/index.htm?prodId=214439",
+      "title": "변우석 팬미팅 투어 〈The Secret Library〉 앵콜 멤버십 선예매 인증 2026 ByeonWooSeok Asia Fanmeeting Tour 〈The Secret Library〉 Encore in Seoul 2026.12.30 - 2026.12.30",
+      "url": "https://ticket.melon.com/performance/index.htm?prodId=214374",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
+      "verification_status": "未核实首次预售时间"
+    },
+    {
+      "platform": "Melon Ticket",
+      "title": "2026 대구힙합페스티벌 파이널 티켓 오픈! 2026 대구힙합페스티벌 2026.12.25 - 2026.12.26",
+      "url": "https://ticket.melon.com/performance/index.htm?prodId=213665",
+      "source_page": "https://ticket.melon.com/main/index.htm",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -240,15 +248,15 @@
       "title": "2027 에픽하이 콘서트 타블로 ・ 미쓰라 ・ 투컷 체조 회동 2027 에픽하이 콘서트 2027.01.22 - 2027.01.24",
       "url": "https://ticket.melon.com/performance/index.htm?prodId=213943",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Melon Ticket",
-      "title": "한로로 5th 단독콘서트 물음표 한로로 5th 단독콘서트 [물음표] 2027.01.02 - 2027.01.03",
-      "url": "https://ticket.melon.com/performance/index.htm?prodId=214165",
+      "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “초행성” in Goyang YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “초행성” in Goyang 2027.04.17 - 2027.04.17",
+      "url": "https://ticket.melon.com/performance/index.htm?prodId=214279",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -256,7 +264,7 @@
       "title": "AGF 2026 레드 스테이지 오픈! Anime X Game Festival 2026 2026.12.04 - 2026.12.06",
       "url": "https://ticket.melon.com/performance/bridge.htm?brgId=100534",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -264,7 +272,7 @@
       "title": "뮤지컬 〈두 도시 이야기〉 카이 신성록 고은성 뮤지컬 〈두 도시 이야기〉 2026.11.11 - 2027.02.08",
       "url": "https://ticket.melon.com/performance/index.htm?prodId=213865",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -272,15 +280,7 @@
       "title": "뮤지컬 < 레베카> 역대급 라인업 뮤지컬 < 레베카> 2026.11.24 - 2027.03.14",
       "url": "https://ticket.melon.com/performance/bridge.htm?brgId=100532",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
-      "verification_status": "未核实首次预售时间"
-    },
-    {
-      "platform": "Melon Ticket",
-      "title": "아름다운 싱어송라이터 시리즈 2026 백현진, 윤지영, 허회경 등 아름다운 싱어송라이터 시리즈 2026 2026.12.23 - 2026.12.30",
-      "url": "https://ticket.melon.com/performance/bridge.htm?brgId=100541",
-      "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -288,7 +288,7 @@
       "title": "2026 청년문화예술패스 06~07년생 덕질지원금 2026 청년문화예술패스 2026-08-10 - 2026-12-31",
       "url": "https://ticket.melon.com/plan/index.htm?planId=100101",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -296,7 +296,7 @@
       "title": "롤링홀 32주년 기념공연 홍대의 뮤직 메카, 롤링홀! 롤링홀 32주년 2026-11-25 - 2027-12-31",
       "url": "https://ticket.melon.com/plan/index.htm?planId=100102",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -304,7 +304,7 @@
       "title": "이런 공연 어때? 나만 알고 싶은 공연 이주의 추천공연 2018-05-03 - 2099-12-31",
       "url": "https://ticket.melon.com/plan/index.htm?planId=100008",
       "source_page": "https://ticket.melon.com/main/index.htm",
-      "discovered_at": "2026-11-30T02:27:10Z",
+      "discovered_at": "2026-12-01T03:18:22Z",
       "verification_status": "未核实首次预售时间"
     }
   ],
