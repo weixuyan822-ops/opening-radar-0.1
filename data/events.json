@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:43:54Z",
+  "generated_at": "2026-12-04T03:05:49Z",
   "policy": "Public HTML only. First presale must be manually verified; next 90 days.",
   "events": [],
   "candidates": [
@@ -8,7 +8,7 @@
       "title": "최근 본 최근 본 상품",
       "url": "https://nol.yanolja.com/recent-product/list?target=HOME",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-12-03T03:43:54Z",
+      "discovered_at": "2026-12-04T03:05:49Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -16,7 +16,7 @@
       "title": "전시/행사",
       "url": "https://nol.yanolja.com/ticket/display/ranking/exhibition",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-12-03T03:43:54Z",
+      "discovered_at": "2026-12-04T03:05:49Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -24,7 +24,7 @@
       "title": "클래식/무용",
       "url": "https://nol.yanolja.com/ticket/display/ranking/classic",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-12-03T03:43:54Z",
+      "discovered_at": "2026-12-04T03:05:49Z",
       "verification_status": "未核实首次预售时间"
     },
     {
@@ -32,87 +32,87 @@
       "title": "아동/가족",
       "url": "https://nol.yanolja.com/ticket/display/ranking/family",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-12-03T03:43:54Z",
+      "discovered_at": "2026-12-04T03:05:49Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Interpark / NOL",
-      "title": "1위 1 JX 2027 TOUR ENCORE CONCERT 〈CORE〉 in BUSAN 장소 BEXCO 공연기간 27.01.01 ~ 27.01.03 단독판매 예매율 16.5퍼센트 예매율 16.5%",
+      "title": "1위 1 JX 2027 TOUR ENCORE CONCERT 〈CORE〉 in BUSAN 장소 BEXCO 공연기간 27.01.01 ~ 27.01.03 단독판매 예매율 23.5퍼센트 예매율 23.5%",
       "url": "https://nol.yanolja.com/ticket/products/26016892",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-12-03T03:43:54Z",
+      "discovered_at": "2026-12-04T03:05:49Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Interpark / NOL",
-      "title": "2위 2 김용빈 전국투어 콘서트 ‘동행’ in 성남 장소 성남아트센터 오페라하우스 공연기간 27.01.09 ~ 27.01.10 예매율 7.0퍼센트 예매율 7.0%",
+      "title": "2위 2 2026-27 이무진 전국투어 콘서트 ［겨울 인사 : From Winter］ - 서울 장소 연세대학교 대강당 공연기간 27.01.16 ~ 27.01.17 예매율 11.5퍼센트 예매율 11.5%",
+      "url": "https://nol.yanolja.com/ticket/products/26017258",
+      "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
+      "discovered_at": "2026-12-04T03:05:49Z",
+      "verification_status": "未核实首次预售时间"
+    },
+    {
+      "platform": "Interpark / NOL",
+      "title": "3위 3 김용빈 전국투어 콘서트 ‘동행’ in 성남 장소 성남아트센터 오페라하우스 공연기간 27.01.09 ~ 27.01.10 예매율 3.3퍼센트 예매율 3.3%",
       "url": "https://nol.yanolja.com/ticket/products/26017205",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-12-03T03:43:54Z",
+      "discovered_at": "2026-12-04T03:05:49Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Interpark / NOL",
-      "title": "3위 3 2027 SUPER JUNIOR-D＆E LIVE TOUR D＆ESTIVAL: The 15/15 장소 네이버 아레나 앳 인스파이어 공연기간 27.01.09 ~ 27.01.10 예매율 5.0퍼센트 예매율 5.0%",
-      "url": "https://nol.yanolja.com/ticket/products/26016656",
-      "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-12-03T03:43:54Z",
-      "verification_status": "未核实首次预售时间"
-    },
-    {
-      "platform": "Interpark / NOL",
-      "title": "4위 4 COUNTDOWN FANTASY 2026-2027 장소 킨텍스 제2전시장 6,7,8,9,10홀 공연기간 26.12.31 ~ 27.01.01 예매율 2.9퍼센트 예매율 2.9%",
-      "url": "https://nol.yanolja.com/ticket/products/26014568",
-      "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-12-03T03:43:54Z",
-      "verification_status": "未核实首次预售时间"
-    },
-    {
-      "platform": "Interpark / NOL",
-      "title": "5위, 신규 5 NEW 2026 김창옥 토크콘서트 시즌5 - 인천 장소 인천문화예술회관 대공연장 공연기간 26.12.27 예매율 2.6퍼센트 예매율 2.6%",
-      "url": "https://nol.yanolja.com/ticket/products/26013469",
-      "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-12-03T03:43:54Z",
-      "verification_status": "未核实首次预售时间"
-    },
-    {
-      "platform": "Interpark / NOL",
-      "title": "6위 6 마룬5 내한공연 장소 킨텍스 제1전시장 4,5홀 공연기간 27.01.27 단독판매 예매율 2.5퍼센트 예매율 2.5%",
-      "url": "https://nol.yanolja.com/ticket/products/26011315",
-      "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-12-03T03:43:54Z",
-      "verification_status": "未核实首次预售时间"
-    },
-    {
-      "platform": "Interpark / NOL",
-      "title": "7위 7 브루노 마스 내한공연 장소 고양종합운동장 주경기장 공연기간 27.05.21 ~ 27.05.30 단독판매 예매율 2.3퍼센트 예매율 2.3%",
+      "title": "4위 4 브루노 마스 내한공연 장소 고양종합운동장 주경기장 공연기간 27.05.21 ~ 27.05.30 단독판매 예매율 2.5퍼센트 예매율 2.5%",
       "url": "https://nol.yanolja.com/ticket/products/26012591",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-12-03T03:43:54Z",
+      "discovered_at": "2026-12-04T03:05:49Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Interpark / NOL",
-      "title": "8위 8 2026 DAVICHI CONCERT 〈IN OUR SCENES〉 장소 KSPO DOME 공연기간 26.12.12 ~ 26.12.13 단독판매 예매율 2.3퍼센트 예매율 2.3%",
-      "url": "https://nol.yanolja.com/ticket/products/26014056",
+      "title": "5위 5 2027 SUPER JUNIOR-D＆E LIVE TOUR D＆ESTIVAL: The 15/15 장소 네이버 아레나 앳 인스파이어 공연기간 27.01.09 ~ 27.01.10 예매율 2.2퍼센트 예매율 2.2%",
+      "url": "https://nol.yanolja.com/ticket/products/26016656",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-12-03T03:43:54Z",
+      "discovered_at": "2026-12-04T03:05:49Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Interpark / NOL",
-      "title": "9위 9 2026 성시경 연말 콘서트 〈성시경〉 장소 KSPO DOME 공연기간 26.12.31 ~ 27.01.03 단독판매 예매율 2.2퍼센트 예매율 2.2%",
+      "title": "6위 6 2026 성시경 연말 콘서트 〈성시경〉 장소 KSPO DOME 공연기간 26.12.31 ~ 27.01.03 단독판매 예매율 1.9퍼센트 예매율 1.9%",
       "url": "https://nol.yanolja.com/ticket/products/26015783",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-12-03T03:43:54Z",
+      "discovered_at": "2026-12-04T03:05:49Z",
       "verification_status": "未核实首次预售时间"
     },
     {
       "platform": "Interpark / NOL",
-      "title": "10위 10 iKON FANCONCERT in SEOUL -FOUREVER HOMECOMING- 장소 세종대학교 대양홀 공연기간 27.01.09 ~ 27.01.10 단독판매 예매율 2.0퍼센트 예매율 2.0%",
-      "url": "https://nol.yanolja.com/ticket/products/26017099",
+      "title": "7위 7 마룬5 내한공연 장소 킨텍스 제1전시장 4,5홀 공연기간 27.01.27 단독판매 예매율 1.9퍼센트 예매율 1.9%",
+      "url": "https://nol.yanolja.com/ticket/products/26011315",
       "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
-      "discovered_at": "2026-12-03T03:43:54Z",
+      "discovered_at": "2026-12-04T03:05:49Z",
+      "verification_status": "未核实首次预售时间"
+    },
+    {
+      "platform": "Interpark / NOL",
+      "title": "8위 8 COUNTDOWN FANTASY 2026-2027 장소 킨텍스 제2전시장 6,7,8,9,10홀 공연기간 26.12.31 ~ 27.01.01 예매율 1.6퍼센트 예매율 1.6%",
+      "url": "https://nol.yanolja.com/ticket/products/26014568",
+      "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
+      "discovered_at": "2026-12-04T03:05:49Z",
+      "verification_status": "未核实首次预售时间"
+    },
+    {
+      "platform": "Interpark / NOL",
+      "title": "9위 9 2026 DAVICHI CONCERT 〈IN OUR SCENES〉 장소 KSPO DOME 공연기간 26.12.12 ~ 26.12.13 단독판매 예매율 1.6퍼센트 예매율 1.6%",
+      "url": "https://nol.yanolja.com/ticket/products/26014056",
+      "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
+      "discovered_at": "2026-12-04T03:05:49Z",
+      "verification_status": "未核实首次预售时间"
+    },
+    {
+      "platform": "Interpark / NOL",
+      "title": "10위 10 2026-27 엠씨더맥스 이수 콘서트 ‘겨울나기’ - 서울 장소 코엑스 D홀 (COEX HALL D) 공연기간 26.12.31 ~ 27.01.01 단독판매 예매율 1.4퍼센트 예매율 1.4%",
+      "url": "https://nol.yanolja.com/ticket/products/26015028",
+      "source_page": "https://nol.yanolja.com/ticket/display/ranking/concert",
+      "discovered_at": "2026-12-04T03:05:49Z",
       "verification_status": "未核实首次预售时间"
     }
   ],
